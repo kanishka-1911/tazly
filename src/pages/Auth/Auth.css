@@ -1,0 +1,54 @@
+.auth-page {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: #fcdefe;
+}
+.auth-card {
+  background: white;
+  padding: 24px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  width: 320px;
+}
+.auth-card h2 {
+  margin-bottom: 16px;
+  text-align: center;
+  color: purple;
+  font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+}
+.auth-card input {
+  width: 100%;
+  padding: 8px;
+  margin: 8px 0;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+.auth-card button {
+  width: 100%;
+  padding: 10px;
+  margin-top: 12px;
+  background: purple;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+.auth-card button:hover {
+  background: plum;
+}
+.error {
+  color: red;
+  font-size: 0.9rem;
+  margin: 4px 0;
+  text-align: center;
+}
+.auth-card p {
+  text-align: center;
+  margin-top: 12px;
+}
+.auth-card a {
+  color: #5f1e67;
+  text-decoration: none;
+}

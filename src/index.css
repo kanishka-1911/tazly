@@ -1,0 +1,35 @@
+:root {
+  --primary: #C2C4FD;
+  --primary-dark: #9FA2F7;
+  --text: #111827;
+  --bg: #fcdefe;
+  --success: #34D399;
+  --danger: #F87171;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; font-family: Arial, sans-serif; }
+
+body { background: var(--bg); color: var(--text); }
+
+button {
+  cursor: pointer;
+  border: none;
+  border-radius: 8px;
+  padding: 8px 14px;
+  background: var(--primary);
+  color: white;
+  font-weight: 600;
+}
+
+button:hover { filter: brightness(0.9); }
+
+a { text-decoration: none; color: var(--primary); }
+
+input {
+  padding: 8px 10px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  outline: none;
+}
+
+input:focus { border-color: var(--primary); }

@@ -1,0 +1,114 @@
+.performance-page {
+  background-color: #FCDEFE;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.performance-content {
+  flex: 1;
+  max-width: 950px;
+  margin: 90px auto 40px auto;
+  padding: 20px;
+  text-align: center;
+}
+
+.performance-content h2 {
+  color: purple;
+  font-size: 1.7rem;
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+.summary-text {
+  color: #555;
+  margin-bottom: 30px;
+  font-size: 1.1rem;
+  font-style: italic;
+}
+
+.chart-section {
+  
+  background: white;
+  border-radius: 16px;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.1);
+  padding: 20px;
+  margin-bottom: 40px;
+  
+}
+
+.productivity-summary {
+  margin-top: 40px;
+  border:0.5px solid purple;
+  border-radius: 10px;
+  padding: 10px;
+}
+.productivity-summary h3 {
+  color: purple;
+  margin-bottom: 8px;
+  font-style: italic;
+}
+.productivity-percent {
+  font-size: 2rem;
+  font-weight: bold;
+  color: #9b5de5;
+}
+.productivity-message {
+  font-size: 1rem;
+  color: #444;
+  margin-top: 8px;
+}
+
+.consistency-tips {
+  background: white;
+  border-radius: 14px;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.1);
+  padding: 24px;
+  text-align: left;
+  font-style: oblique;
+
+}
+.consistency-tips h3 {
+  color: purple;
+  text-align: center;
+  margin-bottom: 10px;
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+.consistency-tips ul {
+  margin-top: 20px;
+  list-style: none;
+  padding: 0;
+
+}
+.consistency-tips li {
+  margin: 10px 0;
+  color: #333;
+  font-size: 1rem;
+ 
+}
+
+
+.performance-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.chart-toggle {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background-color: purple;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  padding: 8px 12px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.chart-toggle:hover {
+  background-color: #ED88FA;
+  transform: scale(1.03);
+}
